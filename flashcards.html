@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Flashcards — AQA A-Level Psychology</title>
+<meta name="description" content="Interactive flashcards for AQA A-Level Psychology — flip cards to test your recall by topic or mixed." />
+<link rel="stylesheet" href="style.css" />
+<script>try{if(localStorage.getItem("psych-theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><span class="logo" aria-hidden="true">ψ</span><span class="brand-name">A-Level Psychology</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <details id="topicsMenu"><summary>Topics</summary><div class="menu"><div><p>Paper 1</p><ul><li><a href="social-influence.html">Social Influence</a></li><li><a href="memory.html">Memory</a></li><li><a href="attachment.html">Attachment</a></li><li><a href="psychopathology.html">Psychopathology</a></li></ul></div><div><p>Paper 2</p><ul><li><a href="approaches.html">Approaches</a></li><li><a href="biopsychology.html">Biopsychology</a></li><li><a href="research-methods.html">Research Methods</a></li></ul></div><div><p>Paper 3</p><ul><li><a href="issues-debates.html">Issues &amp; Debates</a></li><li><a href="relationships.html">Relationships</a></li><li><a href="schizophrenia.html">Schizophrenia</a></li><li><a href="forensic.html">Forensic</a></li></ul></div></div></details>
+      <a href="flashcards.html" aria-current="page">Flashcards</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="practice.html">Exam practice</a>
+      <button class="theme-btn" onclick="toggleTheme()" aria-label="Switch between light and dark" title="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a.6.6 0 0 0-.8-.7 9.8 9.8 0 1 0 12.6 12.6.6.6 0 0 0-.7-.8z"/></svg></button>
+    </nav>
+  </div>
+</header>
+
+<main class="tool">
+  <h1>Flashcards</h1>
+  <p class="lead">Say your answer out loud, flip the card, then be honest. Cards you miss come back sooner.</p>
+  <div class="fc-controls">
+    <label for="fcTopic">Topic:</label><select class="select" id="fcTopic"></select>
+    <label for="fcMode">Show:</label><select class="select" id="fcMode"><option value="due">Cards to learn today</option><option value="all">Every card</option></select>
+  </div>
+  <div id="fcPlay">
+  <button class="flashcard" id="flashcard" type="button">
+    <span class="flashcard-inner">
+      <span class="flashcard-face flashcard-front"><span class="topic"></span><span class="q">Loading</span><span class="hint">Tap to see the answer</span></span>
+      <span class="flashcard-face flashcard-back"><span class="topic"></span><span class="a"></span><span class="hint">Tap to flip back</span></span>
+    </span>
+  </button>
+  <div class="fc-controls centre">
+    <button class="btn primary" id="fcFlip" type="button">Flip the card</button>
+    <span id="fcRate" hidden><button class="btn" id="fcMissed" type="button">Didn’t know it</button><button class="btn primary" id="fcKnew" type="button">Knew it</button></span>
+  </div>
+  <p class="fc-progress" id="fcProgress"></p>
+  <p class="keys">Keyboard: Enter to flip, then 1 for didn’t know, 2 for knew it</p>
+  </div>
+  <div id="fcDone" class="note" hidden>
+    <h2>All done for today</h2>
+    <p id="fcDoneText"></p>
+    <p><button class="btn" id="fcAll" type="button">Go through every card</button></p>
+  </div>
+</main>
+
+<footer>
+  <p class="made-for">Made for Amy</p>
+  <p class="disclaimer">A student revision aid, not official AQA material. Use it alongside your textbook and class notes.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

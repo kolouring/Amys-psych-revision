@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Quiz — AQA A-Level Psychology</title>
+<meta name="description" content="Multiple-choice quiz for AQA A-Level Psychology with instant feedback and scoring." />
+<link rel="stylesheet" href="style.css" />
+<script>try{if(localStorage.getItem("psych-theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><span class="logo" aria-hidden="true">ψ</span><span class="brand-name">A-Level Psychology</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <details id="topicsMenu"><summary>Topics</summary><div class="menu"><div><p>Paper 1</p><ul><li><a href="social-influence.html">Social Influence</a></li><li><a href="memory.html">Memory</a></li><li><a href="attachment.html">Attachment</a></li><li><a href="psychopathology.html">Psychopathology</a></li></ul></div><div><p>Paper 2</p><ul><li><a href="approaches.html">Approaches</a></li><li><a href="biopsychology.html">Biopsychology</a></li><li><a href="research-methods.html">Research Methods</a></li></ul></div><div><p>Paper 3</p><ul><li><a href="issues-debates.html">Issues &amp; Debates</a></li><li><a href="relationships.html">Relationships</a></li><li><a href="schizophrenia.html">Schizophrenia</a></li><li><a href="forensic.html">Forensic</a></li></ul></div></div></details>
+      <a href="flashcards.html">Flashcards</a>
+      <a href="quiz.html" aria-current="page">Quiz</a>
+      <a href="practice.html">Exam practice</a>
+      <button class="theme-btn" onclick="toggleTheme()" aria-label="Switch between light and dark" title="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a.6.6 0 0 0-.8-.7 9.8 9.8 0 1 0 12.6 12.6.6.6 0 0 0-.7-.8z"/></svg></button>
+    </nav>
+  </div>
+</header>
+
+<main class="tool">
+  <h1>Quiz</h1>
+  <p class="lead">Pick a topic, or test yourself on everything.</p>
+
+  <div class="quiz-controls">
+    <label for="quizTopic">Topic:</label>
+    <select class="select" id="quizTopic"></select>
+    <button class="btn" id="quizStart">Start again</button>
+  </div>
+
+  <div class="panel" id="quizWrap">Loading…</div>
+</main>
+
+<footer>
+  <p class="made-for">Made for Amy</p>
+  <p class="disclaimer">A student revision aid, not official AQA material. Use it alongside your textbook and class notes.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

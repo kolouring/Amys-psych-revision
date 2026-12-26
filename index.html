@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AQA A-Level Psychology Revision</title>
+<meta name="description" content="Free revision notes, key studies and interactive flashcards and quizzes for AQA A-Level Psychology." />
+<link rel="stylesheet" href="style.css" />
+<script>try{if(localStorage.getItem("psych-theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><span class="logo" aria-hidden="true">ψ</span><span class="brand-name">A-Level Psychology</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <details id="topicsMenu"><summary>Topics</summary><div class="menu"><div><p>Paper 1</p><ul><li><a href="social-influence.html">Social Influence</a></li><li><a href="memory.html">Memory</a></li><li><a href="attachment.html">Attachment</a></li><li><a href="psychopathology.html">Psychopathology</a></li></ul></div><div><p>Paper 2</p><ul><li><a href="approaches.html">Approaches</a></li><li><a href="biopsychology.html">Biopsychology</a></li><li><a href="research-methods.html">Research Methods</a></li></ul></div><div><p>Paper 3</p><ul><li><a href="issues-debates.html">Issues &amp; Debates</a></li><li><a href="relationships.html">Relationships</a></li><li><a href="schizophrenia.html">Schizophrenia</a></li><li><a href="forensic.html">Forensic</a></li></ul></div></div></details>
+      <a href="flashcards.html">Flashcards</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="practice.html">Exam practice</a>
+      <button class="theme-btn" onclick="toggleTheme()" aria-label="Switch between light and dark" title="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a.6.6 0 0 0-.8-.7 9.8 9.8 0 1 0 12.6 12.6.6.6 0 0 0-.7-.8z"/></svg></button>
+    </nav>
+  </div>
+</header>
+
+<main class="home">
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Psychology revision, made for Amy</h1>
+      <p>Notes, key studies and evaluation points for AQA A-Level Psychology. Start with a card, then pick a topic.</p>
+      <p class="actions"><a class="btn primary" href="quiz.html">Take the quiz</a><a class="btn" href="practice.html">Exam practice</a></p>
+    </div>
+    <div class="deck">
+      <button class="flashcard" id="homeCard" type="button">
+        <span class="flashcard-inner">
+          <span class="flashcard-face flashcard-front"><span class="topic"></span><span class="q"></span><span class="hint">Tap to see the answer</span></span>
+          <span class="flashcard-face flashcard-back"><span class="topic"></span><span class="a"></span><span class="hint">Tap to flip back</span></span>
+        </span>
+      </button>
+      <p class="deck-links"><button class="linkish" id="homeNext" type="button">Try another card</button><a href="flashcards.html">All flashcards</a></p>
+    </div>
+  </section>
+  <section class="progress" id="progress" hidden>
+    <h2>How it’s going</h2>
+    <div class="bar"><span id="progressBar" style="width:0"></span></div>
+    <p><span id="progressText"></span> <a id="progressNext" href="#topics"></a></p>
+    <p class="small">Saved on this device only. <button class="linkish" id="progressReset" type="button">Clear progress</button></p>
+  </section>
+  <div class="folders" id="topics">
+    <section class="folder">
+      <h2>Paper 1</h2>
+      <div class="folder-body"><p>Introductory topics</p>
+        <ul><li><a href="social-influence.html"><strong>Social Influence</strong><span>Conformity, obedience and minority influence</span></a></li><li><a href="memory.html"><strong>Memory</strong><span>Memory models, forgetting and eyewitnesses</span></a></li><li><a href="attachment.html"><strong>Attachment</strong><span>Bowlby, the Strange Situation and deprivation</span></a></li><li><a href="psychopathology.html"><strong>Psychopathology</strong><span>Phobias, depression and OCD</span></a></li></ul>
+      </div>
+    </section>
+    <section class="folder">
+      <h2>Paper 2</h2>
+      <div class="folder-body"><p>Psychology in context</p>
+        <ul><li><a href="approaches.html"><strong>Approaches</strong><span>Six ways of explaining behaviour</span></a></li><li><a href="biopsychology.html"><strong>Biopsychology</strong><span>Neurons, hormones and the brain</span></a></li><li><a href="research-methods.html"><strong>Research Methods</strong><span>Designing studies, ethics and statistics</span></a></li></ul>
+      </div>
+    </section>
+    <section class="folder" id="paper3">
+      <h2>Paper 3</h2>
+      <div class="folder-body"><p>Issues and options</p>
+        <ul><li><a href="issues-debates.html"><strong>Issues &amp; Debates</strong><span>Everyone sits this one</span></a></li><li><a href="relationships.html"><strong>Relationships</strong><span>Option 1: attraction and breakdown</span></a></li><li><a href="schizophrenia.html"><strong>Schizophrenia</strong><span>Option 2: symptoms, causes and treatment</span></a></li><li><a href="forensic.html"><strong>Forensic</strong><span>Option 3: profiling and offending</span></a></li></ul>
+      </div>
+    </section>
+  </div>
+  <section class="guide">
+    <h2>Reading the notes</h2>
+    <dl>
+      <div><dt class="k-plain">Plain text</dt><dd>What you need to know and describe (AO1).</dd></div>
+      <div><dt class="k-study">Yellow</dt><dd>A key study worth learning by name.</dd></div>
+      <div><dt class="k-eval">Pink</dt><dd>Evaluation points for essays (AO3).</dd></div>
+      <div><dt class="k-old">Dashed</dt><dd>No longer examined from summer 2027. <a href="https://www.aqa.org.uk/subjects/psychology/a-level/psychology-7182/specification">Check the AQA spec</a></dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer>
+  <p class="made-for">Made for Amy</p>
+  <p class="disclaimer">A student revision aid, not official AQA material. Use it alongside your textbook and class notes.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

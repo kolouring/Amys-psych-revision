@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Research Methods — AQA A-Level Psychology</title>
+<meta name="description" content="Revision notes for Research Methods: experiments, variables, designs, sampling, ethics, data handling and statistics." />
+<link rel="stylesheet" href="style.css" />
+<script>try{if(localStorage.getItem("psych-theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><span class="logo" aria-hidden="true">ψ</span><span class="brand-name">A-Level Psychology</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <details id="topicsMenu"><summary class="here">Topics</summary><div class="menu"><div><p>Paper 1</p><ul><li><a href="social-influence.html">Social Influence</a></li><li><a href="memory.html">Memory</a></li><li><a href="attachment.html">Attachment</a></li><li><a href="psychopathology.html">Psychopathology</a></li></ul></div><div><p>Paper 2</p><ul><li><a href="approaches.html">Approaches</a></li><li><a href="biopsychology.html">Biopsychology</a></li><li><a href="research-methods.html" aria-current=page>Research Methods</a></li></ul></div><div><p>Paper 3</p><ul><li><a href="issues-debates.html">Issues &amp; Debates</a></li><li><a href="relationships.html">Relationships</a></li><li><a href="schizophrenia.html">Schizophrenia</a></li><li><a href="forensic.html">Forensic</a></li></ul></div></div></details>
+      <a href="flashcards.html">Flashcards</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="practice.html">Exam practice</a>
+      <button class="theme-btn" onclick="toggleTheme()" aria-label="Switch between light and dark" title="Switch between light and dark"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a.6.6 0 0 0-.8-.7 9.8 9.8 0 1 0 12.6 12.6.6.6 0 0 0-.7-.8z"/></svg></button>
+    </nav>
+  </div>
+</header>
+
+<main class="topic">
+  <h1>Research Methods</h1>
+  <p class="lead">The toolkit for doing psychology scientifically — and the maths and ethics behind it. Worth marks on every paper.</p>
+
+  <div class="toc">
+    <strong>On this page</strong>
+    <a href="#variables">Aims, hypotheses &amp; variables</a>
+    <a href="#experiments">Experiments &amp; designs</a>
+    <a href="#nonexp">Other methods</a>
+    <a href="#sampling">Sampling</a>
+    <a href="#ethics">Ethics</a>
+    <a href="#validity">Validity &amp; reliability</a>
+    <a href="#process">Pilots, peer review &amp; reports</a>
+    <a href="#stats">Data &amp; statistics</a>
+  </div>
+
+  <section id="variables">
+    <h2>Aims, hypotheses &amp; variables</h2>
+    <ul class="clean">
+      <li><strong>Aim</strong> — general purpose. <strong>Hypothesis</strong> — precise, testable prediction.</li>
+      <li><strong>Directional (one-tailed)</strong> states direction; <strong>non-directional (two-tailed)</strong> does not (use when no prior research).</li>
+      <li><strong>Null hypothesis</strong> — predicts no effect / due to chance.</li>
+      <li><strong>IV</strong> (manipulated) &amp; <strong>DV</strong> (measured); must be <strong>operationalised</strong>.</li>
+      <li><strong>Extraneous</strong> variables (nuisance) vs <strong>confounding</strong> variables (vary with the IV) <span class="tag old">Not in current spec</span>; <strong>demand characteristics</strong> &amp; <strong>investigator effects</strong>.</li>
+    </ul>
+  </section>
+
+  <section id="experiments">
+    <h2>Experiments &amp; experimental designs</h2>
+    <table class="key">
+      <tr><th>Type</th><th>IV</th><th>Setting</th></tr>
+      <tr><td>Lab</td><td>Manipulated</td><td>Controlled → high control, lower ecological validity</td></tr>
+      <tr><td>Field</td><td>Manipulated</td><td>Natural setting → higher realism, less control</td></tr>
+      <tr><td>Natural</td><td>Naturally occurring</td><td>Researcher measures DV only</td></tr>
+      <tr><td>Quasi</td><td>Pre-existing (e.g., age, sex)</td><td>Cannot randomly allocate</td></tr>
+    </table>
+    <table class="key">
+      <tr><th>Design</th><th>Strength</th><th>Weakness</th></tr>
+      <tr><td>Independent groups</td><td>No order effects</td><td>Participant variables; needs more people</td></tr>
+      <tr><td>Repeated measures</td><td>Controls participant variables</td><td>Order effects (use counterbalancing); demand characteristics</td></tr>
+      <tr><td>Matched pairs</td><td>Reduces participant variables, no order effects</td><td>Time-consuming; matching imperfect</td></tr>
+    </table>
+  </section>
+
+  <section id="nonexp">
+    <h2>Other research methods</h2>
+    <ul class="clean">
+      <li><strong>Observations</strong> — naturalistic/controlled, covert/overt, participant/non-participant; behavioural categories, event/time sampling.</li>
+      <li><strong>Self-report</strong> — questionnaires &amp; interviews (structured/unstructured); open vs closed questions.</li>
+      <li><strong>Correlations</strong> — measure relationships (co-variables); positive/negative/zero; <em>cannot</em> show cause &amp; effect.</li>
+      <li><strong>Case studies</strong> — in-depth on one person/group; rich but low generalisability.</li>
+      <li><strong>Content analysis</strong> — coding qualitative material; <strong>thematic analysis</strong> <span class="tag old">Not in current spec</span>.</li>
+    </ul>
+  </section>
+
+  <section id="sampling">
+    <h2>Sampling</h2>
+    <table class="key">
+      <tr><th>Method</th><th>How</th><th>Issue</th></tr>
+      <tr><td>Random</td><td>Everyone equal chance (e.g., lottery)</td><td>Can still be unrepresentative; time-consuming</td></tr>
+      <tr><td>Systematic</td><td>Every nth person</td><td>Not truly random</td></tr>
+      <tr><td>Stratified</td><td>Proportional subgroups</td><td>Time-consuming; strata must be identified</td></tr>
+      <tr><td>Opportunity</td><td>Whoever's available</td><td>Biased, unrepresentative</td></tr>
+      <tr><td>Volunteer</td><td>Self-selected</td><td>Volunteer bias</td></tr>
+    </table>
+  </section>
+
+  <section id="ethics">
+    <h2>Ethical issues &amp; dealing with them (BPS code)</h2>
+    <ul class="clean">
+      <li><strong>Informed consent</strong> → consent forms (also presumptive/prior general/retrospective).</li>
+      <li><strong>Deception &amp; protection from harm</strong> → full debrief; right to withdraw.</li>
+      <li><strong>Confidentiality &amp; privacy</strong> → anonymity; data protection.</li>
+      <li>Reviewed by an ethics committee; cost–benefit analysis.</li>
+    </ul>
+  </section>
+
+  <section id="validity">
+    <h2>Validity &amp; reliability</h2>
+    <ul class="clean">
+      <li><strong>Reliability</strong> (consistency): test–retest, inter-observer (&gt; +0.80).</li>
+      <li><strong>Validity</strong>: internal (did the IV cause the DV?), external (ecological, population, temporal), face &amp; concurrent.</li>
+      <li>Improve: standardisation, operationalisation, control groups, double-blind.</li>
+    </ul>
+    <div class="panel" style="margin-top:10px;">
+      <strong>Features of a science:</strong> objectivity, empirical method, replicability, falsifiability (Popper), theory construction, paradigms &amp; paradigm shifts (Kuhn).
+    </div>
+  </section>
+
+  <section id="process">
+    <h2>Pilot studies, peer review, reports &amp; the economy</h2>
+    <ul class="clean"><li><strong>Pilot study</strong>: a small trial run to find problems before the real study.</li><li><strong>Peer review</strong>: experts check research before publication. It protects quality, but reviewers may favour existing views, and journals prefer positive results.</li><li><strong>Report sections</strong>: abstract, introduction, method, results, discussion, references.</li><li><strong>Economic implications</strong>: e.g. better treatment for depression can reduce time off work.</li><li><strong>Control</strong>: random allocation, counterbalancing, randomisation, standardisation and control groups.</li></ul>
+  </section>
+
+  <section id="stats">
+    <h2>Data handling &amp; statistics</h2>
+    <h4>Descriptive statistics</h4>
+    <ul class="clean">
+      <li><strong>Central tendency:</strong> mean (uses all data, affected by outliers), median (ordinal, robust), mode (categorical).</li>
+      <li><strong>Dispersion:</strong> range (simple, affected by extremes) &amp; standard deviation (precise, uses all data).</li>
+      <li><strong>Levels of measurement:</strong> nominal, ordinal, interval.</li>
+      <li>Graphs: bar chart, histogram, scattergram; distributions (normal vs skewed).</li>
+    </ul>
+    <h4>Inferential statistics</h4>
+    <ul class="clean">
+      <li><strong>Significance:</strong> p ≤ 0.05 standard; stricter (0.01) when a Type I error is costly.</li>
+      <li><strong>Type I</strong> = false positive (too lenient); <strong>Type II</strong> = false negative (too strict).</li>
+      <li>Choosing a test — by design, level of measurement, and difference vs correlation:</li>
+    </ul>
+    <table class="key"><tr><th>Data</th><th>Difference: unrelated</th><th>Difference: related</th><th>Correlation / association</th></tr><tr><td><strong>Nominal</strong></td><td>Chi-squared</td><td>Sign test</td><td>Chi-squared</td></tr><tr><td><strong>Ordinal</strong></td><td>Mann–Whitney</td><td>Wilcoxon</td><td>Spearman’s rho</td></tr><tr><td><strong>Interval</strong></td><td>Unrelated t-test</td><td>Related t-test</td><td>Pearson’s r</td></tr></table><p>Memory aid, reading each row left to right: “<strong>C</strong>arrots <strong>S</strong>hould <strong>C</strong>ome <strong>M</strong>ashed <strong>W</strong>ith <strong>S</strong>wede <strong>U</strong>nder <strong>R</strong>oast <strong>P</strong>otatoes.”</p>
+<h4>Sign test: worked example</h4>
+<p>Ten people rate their mood before and after a walk. 8 improve (+), 1 gets worse (−), 1 stays the same.</p><ul class="clean"><li>Ignore the person with no change, so <strong>N = 9</strong>.</li><li><strong>S</strong> is the less frequent sign, so <strong>S = 1</strong>.</li><li>The critical value for N = 9 is <strong>1</strong> (two-tailed, p ≤ 0.05).</li><li>S must be <strong>equal to or less than</strong> the critical value. 1 ≤ 1, so the result is significant.</li></ul>
+  </section>
+
+  
+<div class="next-step"><p><a class="btn primary" href="quiz.html?topic=Research%20Methods">Quiz me on this</a><a class="btn" href="flashcards.html?topic=Research%20Methods">Flashcards</a><a class="btn" href="practice.html?topic=Research%20Methods">Exam questions</a><button class="btn" id="markRead" type="button" data-topic="Research Methods">Mark as revised</button></p><a class="next-topic" href="issues-debates.html"><span>Next topic</span>Issues &amp; Debates</a></div>
+</main>
+
+<footer>
+  <p class="made-for">Made for Amy</p>
+  <p class="disclaimer">A student revision aid, not official AQA material. Use it alongside your textbook and class notes.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
